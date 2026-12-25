@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.zhangmiao111111/cybertaoist-mcp",
+  "title": "CyberTaoist — Chinese Calendar, 24 Solar Terms & True Solar Time BaZi",
+  "description": "Stateless remote MCP server for deterministic Chinese lunisolar calendar dates, 24 solar terms (1900-2050), True Solar Time longitude/EoT conversion, and traditional Four Pillars (BaZi) natal charts.",
+  "version": "0.1.0",
+  "websiteUrl": "https://cybertaoist.com",
+  "repository": {
+    "url": "https://github.com/zhangmiao111111/cybertaoist-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cybertaoist.com/api/mcp"
+    }
+  ]
+}

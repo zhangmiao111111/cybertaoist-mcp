@@ -1,0 +1,48 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cybertaoist",
+  "version": "0.1.0",
+  "description": "Calculate Chinese lunar dates, solar terms, true solar time and traditional BaZi natal charts using CyberTaoist.",
+  "author": {
+    "name": "CyberTaoist",
+    "email": "support@cybertaoist.com",
+    "url": "https://cybertaoist.com"
+  },
+  "homepage": "https://cybertaoist.com",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "CyberTaoist",
+        "shortDescription": "Chinese calendar & BaZi",
+        "longDescription": "Calculate the Chinese calendar, 24 solar terms, true solar time, and traditional Four Pillars using explicit calculation conventions.",
+        "category": "Education",
+        "websiteURL": "https://cybertaoist.com",
+        "privacyPolicyURL": "https://cybertaoist.com/legal/privacy",
+        "defaultPrompt": [
+          "List the 24 solar terms for 2027.",
+          "What is the Chinese calendar date for February 4, 2027?",
+          "Calculate a BaZi chart using birth time and location."
+        ],
+        "developerName": "CyberTaoist",
+        "capabilities": [
+          "Chinese calendar",
+          "24 solar terms",
+          "True solar time",
+          "BaZi natal calculation"
+        ],
+        "supportURL": "https://cybertaoist.com/legal/plugin-support",
+        "termsOfServiceURL": "https://cybertaoist.com/legal/terms",
+        "brandColor": "#a8261e",
+        "logo": "./assets/seal.png",
+        "composerIcon": "./assets/seal.png"
+      }
+    }
+  },
+  "keywords": [
+    "Chinese calendar",
+    "BaZi",
+    "Four Pillars",
+    "solar terms",
+    "true solar time"
+  ]
+}
