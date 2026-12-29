@@ -52,3 +52,11 @@ Add `https://cybertaoist.com/api/mcp` as a remote Streamable HTTP MCP server (no
 ## Cultural Context Notice
 
 Chinese almanac and BaZi calculations are provided as deterministic cultural and calendrical references, not scientific predictions or medical, legal, or financial advice.
+
+## Related CyberTaoist Open Data & Research
+
+- **Official Site & Free True Solar Time BaZi Calculator**: https://cybertaoist.com/bazi
+- **Research Essay — The Three-Boundary Problem in Digital BaZi**: https://cybertaoist.com/essays/three-boundary-problem-bazi
+- **Research Essay — 2027 Fire Goat (Ding-Wei) Playbook**: https://cybertaoist.com/essays/2027-fire-goat-ding-wei-playbook
+- **1900–2100 Li Chun vs. Lunar New Year CC0 Dataset**: https://github.com/zhangmiao111111/chinese-solar-year-boundaries
+- **Standalone TypeScript True Solar Time Library (MIT)**: https://github.com/zhangmiao111111/true-solar-time-bazi
