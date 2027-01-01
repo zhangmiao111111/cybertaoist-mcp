@@ -44,6 +44,15 @@ claude mcp add --transport http cybertaoist https://cybertaoist.com/api/mcp
 
 Add `https://cybertaoist.com/api/mcp` as a remote Streamable HTTP MCP server (no API key or OAuth required).
 
+## Glama MCP Directory & Online Testing
+
+[![CyberTaoist MCP Server](https://glama.ai/mcp/connectors/io.github.zhangmiao111111/cybertaoist-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zhangmiao111111/cybertaoist-mcp)
+
+View the verified [CyberTaoist listing on Glama](https://glama.ai/mcp/connectors/io.github.zhangmiao111111/cybertaoist-mcp) to:
+
+- Browse all exposed MCP tools and inspect the connector quality score
+- Test `https://cybertaoist.com/api/mcp` directly in your browser with [MCP Inspector](https://glama.ai/mcp/inspector)
+
 ## Related Open-Source Repositories
 
 - [zhangmiao111111/true-solar-time-bazi](https://github.com/zhangmiao111111/true-solar-time-bazi) — Zero-dependency MIT TypeScript True Solar Time converter
